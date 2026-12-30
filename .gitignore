@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Training / inference output
+runs/
+wandb/
+*.log
+*.cache
+traced_model.pt
+
+# Dataset images are too large for git (labels are tracked)
+dataset/*/images/*
+!dataset/*/images/.gitkeep
+
+# Weights: only the final model is tracked
+*.pt
+*.onnx
+!weights/smrice_yolov7_tiny_best.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+# smrice_4quad_v3 dataset (YOLO format). Paths are relative to the repository root.
+train: ./dataset/train/images
+val: ./dataset/val/images
+test: ./dataset/test/images
+
+nc: 6
+names: ['OT', 'MFM', 'IFM', 'AO', 'OFG', 'OFM']
